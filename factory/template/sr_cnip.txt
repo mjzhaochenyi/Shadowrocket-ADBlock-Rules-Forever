@@ -1,3 +1,7 @@
+# Tailscale
+DOMAIN-SUFFIX,ts.net,TAILSCALE
+IP-CIDR,100.64.0.0/10,TAILSCALE,no-resolve
+
 #
 # 国内外划分，对中国网站直连，外国网站代理。
 #
